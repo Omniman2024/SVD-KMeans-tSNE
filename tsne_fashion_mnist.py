@@ -12,7 +12,6 @@
 #     language: python
 #     name: python3
 # ---
-
 # %% [markdown]
 # ### IMPORTS & LOADING FASHION MNIST
 
@@ -32,6 +31,7 @@ n_samples = 6000
 idx = np.random.choice(len(X_full), size=n_samples, replace=False)
 X = X_full[idx]
 y = y_full[idx]
+
 print("Sampled X shape:", X.shape)
 print("Sampled y shape:", y.shape)
 print("Pixel range:", X.min(), "to", X.max())
