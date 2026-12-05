@@ -49,7 +49,7 @@ svd-kmeans-tsne/
 ## Results and Discussion
 
 ### 1. SVD on Noisy Time Series (Problem 4.1)
-*True physical rank = `2` | Singular values: $s_1 = 24.0611$, $s_2 = 9.6598$, $s_3 = 0.6828 \dots s_{21} = 0.2977$ | 95% $m_\ell$ cutoff = Rank `15`*
+*True physical rank = `2` | Singular values: $`s_1 = 24.0611`$, $`s_2 = 9.6598`$, $`s_3 = 0.6828 \dots s_{21} = 0.2977`$ | 95% $`m_\ell`$ cutoff = Rank `15`*
 
 | Rank ($\ell$) | $m_\ell$ (Eq. 4.3) | RMSE vs. Noisy $X$ | RMSE vs. Clean $X_{\text{clean}}$ | Behavior |
 | :---: | :---: | :---: | :---: | :--- |
@@ -59,7 +59,7 @@ svd-kmeans-tsne/
 
 ![SVD Low-Rank Reconstruction](img/svd_time_series.png)
 
-*Fig-1 : Low-rank SVD reconstructions of two sample time series: Rank 1 underfits due to phase shift, Rank 2 recovers the true noiseless signal (RMSE = 0.0168), and Rank 15 (95% $m_\ell$ cutoff) overfits by chasing random noise.*
+*Fig-1 : Low-rank SVD reconstructions of two sample time series: Rank 1 underfits due to phase shift, Rank 2 recovers the true noiseless signal (RMSE = 0.0168), and Rank 15 (95% $`m_\ell`$ cutoff) overfits by chasing random noise.*
 
 ---
 
@@ -67,7 +67,7 @@ svd-kmeans-tsne/
 
 **A. $K = 3$ Centroid Recovery & Mismatches (Figs. 4.7 & 4.8)**
 
-| Dataset | Cluster 1 Center *(True: `[1.0, 0.0]`)* | Cluster 2 Center *(True: `[1.75, 2.0]`)* | Cluster 3 Center *(True: `[4.0, 0.5]`)* | Mismatches | Loss ($L$) |
+| Dataset | Cluster 1 Center *(True: `[1.0, 0.0]`)* | Cluster 2 Center *(True: `[1.75, 2.0]`)* | Cluster 3 Center *(True: `[4.0, 0.5]`)* | Mismatches | Loss $(L)$ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Separated ($\sigma = 0.6$)** | `(0.926, -0.049)` | `(1.709, 2.091)` | `(4.113, 0.513)` | 1 / 152 | 100.37 |
 | **Overlapping ($\sigma = 0.75$)** | `(1.141, -0.021)` | `(1.654, 2.019)` | `(4.009, 0.436)` | 15 / 152 | 143.67 |
@@ -84,7 +84,7 @@ Sweeping $K = 1 \dots 20$ produces a sharp local minimum at **$K = 3$** on both 
 
 ![K-means L*K Selection Curve](img/k_means_clustering.png)
 
-*Fig-2 : $L \cdot K$ versus $K$ for both separated ($\sigma = 0.6$) and overlapping ($\sigma = 0.75$) datasets, highlighting the parsimonious local minimum at $K = 3$ before $L \cdot K$ drifts lower at large $K$.*
+*Fig-2 : $`L \cdot K`$ versus $`K`$ for both separated ($`\sigma = 0.6`$) and overlapping ($`\sigma = 0.75`$) datasets, highlighting the parsimonious local minimum at $`K = 3`$ before $``L \cdot K`$ drifts lower at large $`K`$.*
 
 ---
 
@@ -96,7 +96,7 @@ Sweeping $K = 1 \dots 20$ produces a sharp local minimum at **$K = 3$** on both 
 
 ![Fashion-MNIST t-SNE Image Archipelago](img/tsne_fashion_mnist.png)
 
-*Fig-3 : 2D t-SNE embedding of 6,000 Fashion-MNIST images (pre-reduced from 784 to 200 dimensions via SVD), with thinned $28 \times 28$ thumbnails showing unsupervised grouping by silhouette and brightness.*
+*Fig-3 : 2D t-SNE embedding of 6,000 Fashion-MNIST images (pre-reduced from 784 to 200 dimensions via SVD), with thinned $`28 \times 28`$ thumbnails showing unsupervised grouping by silhouette and brightness.*
 
 ---
 
