@@ -86,6 +86,7 @@ plt.show()
 # %% [markdown]
 # ### VISUALIZING THE RIGHT SINGULAR VECTORS
 
+
 # %%
 plt.figure(figsize=(8, 4))
 plt.plot(t, Vt[0], marker="o", markersize=4, label="v1 (Signal mode 1)")
