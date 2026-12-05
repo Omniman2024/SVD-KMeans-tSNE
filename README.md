@@ -84,7 +84,7 @@ Sweeping $K = 1 \dots 20$ produces a sharp local minimum at **$K = 3$** on both 
 
 ![K-means L*K Selection Curve](img/k_means_clustering.png)
 
-*Fig-2 : $`L \cdot K`$ versus $`K`$ for both separated ($`\sigma = 0.6`$) and overlapping ($`\sigma = 0.75`$) datasets, highlighting the parsimonious local minimum at $`K = 3`$ before $``L \cdot K`$ drifts lower at large $`K`$.*
+*Fig-2 : $`L \cdot K`$ versus $`K`$ for both separated ($`\sigma = 0.6`$) and overlapping ($`\sigma = 0.75`$) datasets, highlighting the parsimonious local minimum at $`K = 3`$ before $`L \cdot K`$ drifts lower at large $`K`$.*
 
 ---
 
